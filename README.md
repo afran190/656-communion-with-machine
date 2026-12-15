@@ -110,13 +110,11 @@ Open the notebook, run all cells in order, and it will generate the replies and 
 
 ## Repository contents
 
-> Edit this list to match your repo.
-
 ```
 README.md
-<notebook-or-script>        all code: sampling, generation, metrics
-outputs.csv                 116 prompts and replies
-outputs_metrics.csv         replies with sentiment, emotion, stance, and keyword counts
+Frankelis_spirit_eval_final.ipynb             all code: sampling, generation, metrics
+Close_reading_outputs_metrics.csv             replies with sentiment, emotion, stance, and keyword counts
+Frankelis_Final_Project_Documentation.docx.   project documentation and close-reading analysis 
 ```
 
 ## References
