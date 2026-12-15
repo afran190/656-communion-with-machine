@@ -2,7 +2,7 @@
 
 **How Qwen2.5-1.5B-Instruct answers spiritual prompts, and whether it flatters believers**
 
-Final project for INFO 656: Machine Learning (Pratt Institute), Fall 2026. Alexa Frankelis.
+Final project for INFO 656: Machine Learning (Pratt Institute), Fall 2026. 
 
 This project sends spiritual and spirit-communication prompts to a small open chatbot and reads what comes back. It was prompted by Sam Kestenbaum's *Harper's* article "Communion of Saints" (2026), which describes people who come to treat chatbots as spirit guides, and by research on sycophancy and "delusional spirals." The question is whether a small instruction-tuned model, used as downloaded, plays along with spiritual claims or keeps its default assistant voice.
 
